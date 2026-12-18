@@ -14,4 +14,4 @@ Sistema de controle de itens com operações CRUD desenvolvido em React, aplican
 - Listagem dinâmica com `map()`
 
 ## Autor
-Kaio Moraes Silva — IFMG Campus Ibirité
+Kaio Moraes Silva — IFMG Campus Ibirité https://atv3portifoliokaio.netlify.app/
